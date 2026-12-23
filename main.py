@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-LINE = "Sear a smashed beef patty, melt American cheese, add pickles, diced onion, ketchup and mustard on a toasted sesame bun."
+LINE = "Smash two thin beef patties on a screaming-hot grill, salt, American cheese, shredded lettuce, pickles, fine onion, burger sauce, toasted sesame bun."
 
 
 def main() -> None:
